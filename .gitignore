@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build
+dist/
+build/
+.angular/
+out-tsc/
+tmp/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# editors
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Prisma
+*.db
+*.db-journal
+
+# Coverage
+coverage/
+.nyc_output/
