@@ -10,8 +10,8 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
       <mb-empty-state
         icon="🫘"
-        title="Product page placeholder"
-        [description]="'Slug: ' + (slug || 'unknown') + '. Gallery, options and details — Sprint 2.'"
+        title="Страница товара — заглушка"
+        [description]="'Слаг: ' + (slug || 'неизвестно') + '. Галерея, опции и детали — в спринте 2.'"
       />
     </div>
   `,

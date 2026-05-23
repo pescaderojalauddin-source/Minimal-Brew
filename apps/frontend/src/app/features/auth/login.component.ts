@@ -10,14 +10,14 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-md px-6 py-20">
-      <h1 class="font-display text-h2 mb-2 text-center">Welcome back</h1>
+<h1 class="font-display text-h2 mb-2 text-center">С возвращением</h1>
       <p class="text-text-secondary text-center mb-12">
-        Log in to access your orders and favorites.
+Войдите, чтобы увидеть заказы и избранное.
       </p>
 
       <form class="space-y-5">
         <label class="block">
-          <span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Email</span>
+<span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Почта</span>
           <input
             type="email"
             name="email"
@@ -25,7 +25,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
           />
         </label>
         <label class="block">
-          <span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Password</span>
+<span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Пароль</span>
           <input
             type="password"
             name="password"
@@ -33,14 +33,14 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
           />
         </label>
 
-        <ui-button type="submit" variant="primary" size="md" class="w-full block">
-          Log in
+<ui-button type="submit" variant="primary" size="md" class="w-full block">
+Войти
         </ui-button>
       </form>
 
-      <p class="text-center mt-8 text-sm text-text-secondary">
-        No account yet?
-        <a routerLink="/auth/register" class="text-accent hover:underline">Sign up</a>
+<p class="text-center mt-8 text-sm text-text-secondary">
+Нет аккаунта?
+<a routerLink="/auth/register" class="text-accent hover:underline">Создать</a>
       </p>
     </div>
   `,

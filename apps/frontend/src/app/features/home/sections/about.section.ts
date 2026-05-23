@@ -19,15 +19,16 @@ import { CountUpComponent } from '@shared/ui/count-up/count-up.component';
           <p
             class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-6"
           >
-            Our story
+Наша история
           </p>
-          <h2 class="font-display text-h1 leading-tight text-balance">
-            We obsess over the <em class="not-italic text-accent">small things</em> —
-            so you don't have to.
+<h2 class="font-display text-h1 leading-tight text-balance">
+Мы одержимы <em class="not-italic text-accent">мелочами</em>,
+чтобы вы просто наслаждались чашкой.
           </h2>
-          <p class="mt-8 text-body-lg text-text-secondary max-w-xl leading-relaxed">
-            Every bean has a name, a farm, an altitude, a process. We taste, we roast,
-            and we share what we love. No bitterness, no shortcuts, no noise.
+<p class="mt-8 text-body-lg text-text-secondary max-w-xl leading-relaxed">
+У каждого зерна есть имя: ферма, высота, процесс обработки.
+Мы дегустируем, обжариваем и делимся тем, что любим.
+Без горечи, без лишнего шума.
           </p>
         </div>
 
@@ -50,8 +51,8 @@ import { CountUpComponent } from '@shared/ui/count-up/count-up.component';
 export class AboutSection {
   protected readonly visible = signal(false);
   protected readonly stats: { value: number; label: string; suffix?: string }[] = [
-    { value: 12, label: 'Origins' },
-    { value: 38, label: 'Roasts' },
-    { value: 7, label: 'Years' },
+    { value: 12, label: 'Стран' },
+    { value: 38, label: 'Обжарок' },
+    { value: 7, label: 'Лет' },
   ];
 }

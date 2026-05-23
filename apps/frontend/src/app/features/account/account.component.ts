@@ -8,11 +8,11 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
-      <h1 class="font-display text-h1 mb-12">Account</h1>
+      <h1 class="font-display text-h1 mb-12">Личный кабинет</h1>
       <mb-empty-state
         icon="👤"
-        title="Profile placeholder"
-        description="Profile, orders, addresses, favorites, loyalty — Sprint 5."
+        title="Профиль — заглушка"
+        description="Профиль, заказы, адреса, избранное, программа лояльности — в спринте 5."
       />
     </div>
   `,

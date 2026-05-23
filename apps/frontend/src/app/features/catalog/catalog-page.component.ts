@@ -10,15 +10,15 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
       <header class="mb-12">
         <p class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-4">
-          Menu
+Меню
         </p>
-        <h1 class="font-display text-h1">All products</h1>
+        <h1 class="font-display text-h1">Все позиции</h1>
       </header>
 
-      <mb-empty-state
+<mb-empty-state
         icon="☕"
-        title="Catalog coming soon"
-        description="The product grid, filters and sorting will live here. Sprint 2 of the roadmap."
+        title="Каталог скоро появится"
+        description="Сетка товаров, фильтры и сортировка будут здесь. Это спринт 2 роудмэпа."
       />
     </div>
   `,

@@ -10,14 +10,14 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-md px-6 py-20">
-      <h1 class="font-display text-h2 mb-2 text-center">Create an account</h1>
+<h1 class="font-display text-h2 mb-2 text-center">Создать аккаунт</h1>
       <p class="text-text-secondary text-center mb-12">
-        Join Minimal Brew. It's free, of course.
+Присоединяйтесь к Minimal Brew. Конечно же, бесплатно.
       </p>
 
       <form class="space-y-5">
         <label class="block">
-          <span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Name</span>
+<span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Имя</span>
           <input
             type="text"
             name="name"
@@ -25,7 +25,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
           />
         </label>
         <label class="block">
-          <span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Email</span>
+<span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Почта</span>
           <input
             type="email"
             name="email"
@@ -33,7 +33,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
           />
         </label>
         <label class="block">
-          <span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Password</span>
+<span class="font-mono text-xs uppercase tracking-wider text-text-secondary">Пароль</span>
           <input
             type="password"
             name="password"
@@ -41,14 +41,14 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
           />
         </label>
 
-        <ui-button type="submit" variant="primary" size="md" class="w-full block">
-          Create account
+<ui-button type="submit" variant="primary" size="md" class="w-full block">
+Создать аккаунт
         </ui-button>
       </form>
 
-      <p class="text-center mt-8 text-sm text-text-secondary">
-        Already have one?
-        <a routerLink="/auth/login" class="text-accent hover:underline">Log in</a>
+<p class="text-center mt-8 text-sm text-text-secondary">
+Уже есть?
+<a routerLink="/auth/login" class="text-accent hover:underline">Войти</a>
       </p>
     </div>
   `,

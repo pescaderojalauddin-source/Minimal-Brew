@@ -10,15 +10,15 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
-      <h1 class="font-display text-h1 mb-12">Your cart</h1>
+      <h1 class="font-display text-h1 mb-12">Корзина</h1>
 
       <mb-empty-state
         icon="🛒"
-        title="Your cart is empty"
-        description="When you add something, it'll appear here. The drawer and full cart page land in Sprint 3."
+        title="Корзина пуста"
+        description="Когда вы добавите товар, он появится здесь. Дровер и полная корзина — в спринте 3."
       >
         <a routerLink="/menu">
-          <ui-button variant="primary">Browse the menu →</ui-button>
+          <ui-button variant="primary">Смотреть меню →</ui-button>
         </a>
       </mb-empty-state>
     </div>
