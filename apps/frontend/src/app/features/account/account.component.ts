@@ -11,8 +11,8 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
       <h1 class="font-display text-h1 mb-12">Личный кабинет</h1>
       <mb-empty-state
         icon="👤"
-        title="Профиль — заглушка"
-        description="Профиль, заказы, адреса, избранное, программа лояльности — в спринте 5."
+        title="Профиль, заглушка"
+        description="Профиль, заказы, адреса, избранное, программа лояльности, в спринте 5."
       />
     </div>
   `,

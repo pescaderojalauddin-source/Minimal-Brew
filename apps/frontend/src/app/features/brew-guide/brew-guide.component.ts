@@ -7,7 +7,7 @@ const METHODS = [
     ratio: '1:16',
     notes: 'Ярко, многослойно',
     image:
-      'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=900&q=80&auto=format&fit=crop',
+      'assets/brew-guide/v60.jpg',
   },
   {
     name: 'Aeropress',
@@ -15,7 +15,7 @@ const METHODS = [
     ratio: '1:14',
     notes: 'Сочно, чисто',
     image:
-      'https://images.unsplash.com/photo-1521302200778-33500795e128?w=900&q=80&auto=format&fit=crop',
+      'assets/brew-guide/aeropress.jpg',
   },
   {
     name: 'Френч-пресс',
@@ -23,7 +23,7 @@ const METHODS = [
     ratio: '1:15',
     notes: 'Плотно, насыщенно',
     image:
-      'https://images.unsplash.com/photo-1494314671902-399b18174975?w=900&q=80&auto=format&fit=crop',
+      'assets/brew-guide/french-press.jpg',
   },
   {
     name: 'Chemex',
@@ -31,7 +31,7 @@ const METHODS = [
     ratio: '1:17',
     notes: 'Чайно, мягко',
     image:
-      'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop',
+      'assets/brew-guide/chemex.jpg',
   },
   {
     name: 'Колд-брю',
@@ -39,7 +39,7 @@ const METHODS = [
     ratio: '1:8',
     notes: 'Гладко, без кислоты',
     image:
-      'https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=80&auto=format&fit=crop',
+      'assets/brew-guide/cold-brew.jpg',
   },
 ];
 

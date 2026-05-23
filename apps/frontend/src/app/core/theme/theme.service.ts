@@ -4,7 +4,7 @@ type Theme = 'light' | 'dark';
 const STORAGE_KEY = 'mb-theme';
 
 interface ToggleOptions {
-  /** Click coordinates in viewport pixels — used as origin for the circular reveal. */
+  /** Click coordinates in viewport pixels - used as origin for the circular reveal. */
   x: number;
   y: number;
 }

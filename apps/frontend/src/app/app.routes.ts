@@ -10,7 +10,7 @@ export const routes: Routes = [
         path: '',
         loadComponent: () =>
           import('@features/home/home.component').then((m) => m.HomeComponent),
-        title: 'Minimal Brew — Кофе, заваренный медленно',
+        title: 'Minimal Brew · Кофе, заваренный медленно',
       },
       {
         path: 'menu',
@@ -26,13 +26,13 @@ export const routes: Routes = [
         path: 'cart',
         loadComponent: () =>
           import('@features/cart/cart-page.component').then((m) => m.CartPageComponent),
-        title: 'Корзина — Minimal Brew',
+        title: 'Корзина · Minimal Brew',
       },
       {
         path: 'checkout',
         loadComponent: () =>
           import('@features/checkout/checkout.component').then((m) => m.CheckoutComponent),
-        title: 'Оформление заказа — Minimal Brew',
+        title: 'Оформление заказа · Minimal Brew',
       },
       {
         path: 'account',
@@ -47,25 +47,25 @@ export const routes: Routes = [
         path: 'brew-guide',
         loadComponent: () =>
           import('@features/brew-guide/brew-guide.component').then((m) => m.BrewGuideComponent),
-        title: 'Гид по завариванию — Minimal Brew',
+        title: 'Гид по завариванию · Minimal Brew',
       },
       {
         path: 'origins',
         loadComponent: () =>
           import('@features/origins/origins.component').then((m) => m.OriginsComponent),
-        title: 'Происхождение — Minimal Brew',
+        title: 'Происхождение · Minimal Brew',
       },
       {
         path: 'about',
         loadComponent: () =>
           import('@features/about/about.component').then((m) => m.AboutComponent),
-        title: 'О нас — Minimal Brew',
+        title: 'О нас · Minimal Brew',
       },
       {
         path: 'author',
         loadComponent: () =>
           import('@features/author/author.component').then((m) => m.AuthorComponent),
-        title: 'Об авторе — Minimal Brew',
+        title: 'Об авторе · Minimal Brew',
       },
     ],
   },

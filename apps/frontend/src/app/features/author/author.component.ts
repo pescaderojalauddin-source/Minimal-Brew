@@ -20,7 +20,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 
       <div class="relative mx-auto mb-16 aspect-[4/3] max-w-2xl overflow-hidden rounded-lg bg-surface">
         <img
-          src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?w=1400&q=80&auto=format&fit=crop"
+          src="assets/author/hero.jpg"
           alt="Тёплая чашка кофе на столе"
           loading="lazy"
           class="absolute inset-0 h-full w-full object-cover"
@@ -29,11 +29,11 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 
       <div class="space-y-7 text-body-lg leading-relaxed text-text-primary">
         <p class="text-balance">
-          Привет. Меня зовут <strong class="font-medium">Андрей Муратов</strong> —
+          Привет. Меня зовут <strong class="font-medium">Андрей Муратов</strong>,
           и этот сайт мой пет-проект. Маленькая виртуальная кофейня,
           куда хочется заходить просто чтобы посмотреть, как разворачиваются
           секции, как карточка плавно «улетает» в корзину, как переключается
-          тема — мягким кругом из точки клика.
+          тема, мягким кругом из точки клика.
         </p>
 
         <p class="text-balance">
@@ -46,8 +46,8 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
         </p>
 
         <p class="text-balance">
-          Каждая деталь здесь — от тёплых бежевых оттенков и шрифтов
-          Fraunces / Inter до «полёта» товара в корзину и магнитных кнопок —
+          Каждая деталь здесь, от тёплых бежевых оттенков и шрифтов
+          Fraunces / Inter до «полёта» товара в корзину и магнитных кнопок,
           продумана и собрана вручную. Это не финал, это начало:
           впереди реальный каталог, чекаут со Stripe, программа лояльности
           и подписка на кофе.
@@ -55,7 +55,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 
         <p class="text-balance">
           Если хочется обсудить проект, дать обратную связь, предложить
-          сотрудничество или просто поздороваться — буду искренне рад
+          сотрудничество или просто поздороваться, буду искренне рад
           любому сообщению.
         </p>
       </div>
@@ -98,7 +98,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
         </div>
         <div>
           <p class="font-mono text-xs uppercase tracking-wider mb-2">Год</p>
-          <p>2025 — настоящее</p>
+          <p>2025, настоящее</p>
         </div>
       </div>
     </article>

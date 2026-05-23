@@ -15,7 +15,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 
       <div class="relative aspect-[16/9] rounded-lg overflow-hidden bg-surface mb-12">
         <img
-          src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=1400&q=80&auto=format&fit=crop"
+          src="assets/about/hero.jpg"
           alt="Бариста заваривает кофе"
           class="absolute inset-0 h-full w-full object-cover"
           loading="lazy"
@@ -24,12 +24,12 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 
       <div class="space-y-6 text-body-lg leading-relaxed text-text-primary">
         <p>
-          Minimal Brew начался как маленький проект — место, чтобы делиться кофе,
+          Minimal Brew начался как маленький проект, место, чтобы делиться кофе,
           который мы любим, и фермерами, которые его выращивают. Мы верим,
-          что лучшая чашка — та, что уважает труд за каждым зерном.
+          что лучшая чашка, та, что уважает труд за каждым зерном.
         </p>
         <p>
-          Мы обжариваем малыми партиями в тихой мастерской — с той же заботой,
+          Мы обжариваем малыми партиями в тихой мастерской, с той же заботой,
           с какой хороший повар печёт хлеб. Дегустируем каждый день.
           Подстраиваем профиль. Делимся рецептами.
         </p>
