@@ -15,7 +15,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
       <mb-empty-state
         icon="🛒"
         title="Корзина пуста"
-        description="Когда вы добавите товар, он появится здесь. Дровер и полная корзина — в спринте 3."
+        description="Когда вы добавите товар, он появится здесь. Дровер и полная корзина, в спринте 3."
       >
         <a routerLink="/menu">
           <ui-button variant="primary">Смотреть меню →</ui-button>

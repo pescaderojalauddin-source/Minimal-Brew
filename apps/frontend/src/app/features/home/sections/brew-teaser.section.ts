@@ -28,7 +28,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 Медленный пролив. Идеальная чашка.
           </h2>
 <p class="mt-6 text-body-lg text-text-secondary max-w-md leading-relaxed">
-Пошаговые рецепты для V60, Aeropress, френч-пресса и Chemex —
+Пошаговые рецепты для V60, Aeropress, френч-пресса и Chemex,
 с встроенными таймерами и калькулятором пропорций.
           </p>
           <div class="mt-8">
@@ -40,7 +40,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 
         <div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface">
           <img
-            src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=1200&q=80&auto=format&fit=crop"
+            src="assets/home/brew-teaser.jpg"
 alt="Заваривание в пуровере"
             class="absolute inset-0 h-full w-full object-cover"
             loading="lazy"

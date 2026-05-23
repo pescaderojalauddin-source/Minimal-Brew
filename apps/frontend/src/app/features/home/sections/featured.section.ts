@@ -15,7 +15,7 @@ const SAMPLE: Product[] = [
     type: ProductType.BEANS,
     basePrice: 18,
     images: [
-      'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=900&q=80&auto=format&fit=crop',
+      'assets/home/featured/ethiopia-konga.jpg',
     ],
     flavorNotes: ['Цветочный', 'Цитрус', 'Мёд'],
     origin: 'Эфиопия, Йиргачеффе',
@@ -40,7 +40,7 @@ const SAMPLE: Product[] = [
     type: ProductType.BEANS,
     basePrice: 16,
     images: [
-      'https://images.unsplash.com/photo-1559525839-d9acfd3fd02f?w=900&q=80&auto=format&fit=crop',
+      'assets/home/featured/colombia-esperanza.jpg',
     ],
     flavorNotes: ['Шоколад', 'Карамель', 'Слива'],
     origin: 'Колумбия, Уила',
@@ -65,7 +65,7 @@ const SAMPLE: Product[] = [
     type: ProductType.BEANS,
     basePrice: 20,
     images: [
-      'https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=900&q=80&auto=format&fit=crop',
+      'assets/home/featured/kenya-nyeri.jpg',
     ],
     flavorNotes: ['Смородина', 'Томат', 'Тростник'],
     origin: 'Кения, Ньери',
@@ -90,7 +90,7 @@ const SAMPLE: Product[] = [
     type: ProductType.EQUIPMENT,
     basePrice: 28,
     images: [
-      'https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80&auto=format&fit=crop',
+      'assets/home/featured/v60-dripper.jpg',
     ],
     flavorNotes: [],
     origin: null,

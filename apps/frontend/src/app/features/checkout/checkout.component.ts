@@ -11,7 +11,7 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
       <h1 class="font-display text-h1 mb-12">Оформление заказа</h1>
       <mb-empty-state
         icon="💳"
-        title="Чекаут — заглушка"
+        title="Чекаут, заглушка"
         description="Многошаговая форма (Данные → Доставка → Оплата) со Stripe появится в спринте 4."
       />
     </div>

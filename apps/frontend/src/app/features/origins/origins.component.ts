@@ -6,42 +6,42 @@ const ORIGINS = [
     region: 'Йиргачеффе',
     notes: 'Цветы · Цитрус · Мёд',
     image:
-      'https://images.unsplash.com/photo-1518057111178-44a106bad636?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/ethiopia.jpg',
   },
   {
     country: 'Колумбия',
     region: 'Уила',
     notes: 'Шоколад · Карамель · Слива',
     image:
-      'https://images.unsplash.com/photo-1442550528053-c431ecb55509?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/colombia.jpg',
   },
   {
     country: 'Кения',
     region: 'Ньери',
     notes: 'Смородина · Томат · Сахар',
     image:
-      'https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/kenya.jpg',
   },
   {
     country: 'Гватемала',
     region: 'Уэуэтенанго',
     notes: 'Какао · Миндаль · Апельсин',
     image:
-      'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/guatemala.jpg',
   },
   {
     country: 'Коста-Рика',
     region: 'Таррасу',
     notes: 'Мёд · Яблоко · Грецкий орех',
     image:
-      'https://images.unsplash.com/photo-1494314675425-9efbb83bdc7c?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/costa-rica.jpg',
   },
   {
     country: 'Бразилия',
     region: 'Серрадо',
     notes: 'Шоколад · Орехи · Карамель',
     image:
-      'https://images.unsplash.com/photo-1559525839-d9acfd3fd02f?w=900&q=80&auto=format&fit=crop',
+      'assets/origins/brazil.jpg',
   },
 ];
 
