@@ -52,9 +52,15 @@ button {
   background: rgb(var(--text-secondary) / 0.6);
 }
 
-/* View Transitions API */
+/* View Transitions API: let the theme service drive the circular reveal */
 ::view-transition-old(root),
 ::view-transition-new(root) {
-  animation-duration: 500ms;
-  animation-timing-function: var(--ease-out-expo);
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 2;
 }

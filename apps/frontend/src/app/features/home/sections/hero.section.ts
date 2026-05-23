@@ -1,11 +1,12 @@
 import { ChangeDetectionStrategy, Component, HostListener, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ButtonComponent } from '@shared/ui/button/button.component';
+import { MagneticDirective } from '@shared/directives/magnetic.directive';
 
 @Component({
   selector: 'mb-hero',
   standalone: true,
-  imports: [ButtonComponent, RouterLink],
+  imports: [ButtonComponent, RouterLink, MagneticDirective],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section
@@ -59,10 +60,10 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
         <div
           class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 animate-[fade-up_900ms_var(--ease-out-expo)_450ms_both]"
         >
-          <a routerLink="/menu">
+          <a routerLink="/menu" mbMagnetic [magneticStrength]="0.4" class="inline-block">
             <ui-button size="lg" variant="primary">Explore the menu →</ui-button>
           </a>
-          <a routerLink="/brew-guide">
+          <a routerLink="/brew-guide" mbMagnetic [magneticStrength]="0.3" class="inline-block">
             <ui-button size="lg" variant="ghost">Read brew guide</ui-button>
           </a>
         </div>

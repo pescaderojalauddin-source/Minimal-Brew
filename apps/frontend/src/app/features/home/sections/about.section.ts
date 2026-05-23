@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { IntersectDirective } from '@shared/directives/intersect.directive';
+import { CountUpComponent } from '@shared/ui/count-up/count-up.component';
 
 @Component({
   selector: 'mb-about-section',
   standalone: true,
-  imports: [IntersectDirective],
+  imports: [IntersectDirective, CountUpComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section
@@ -33,7 +34,9 @@ import { IntersectDirective } from '@shared/directives/intersect.directive';
         <div class="md:col-span-5 grid grid-cols-3 gap-6 text-center">
           @for (stat of stats; track stat.label) {
             <div>
-              <p class="font-display text-h2 text-accent">{{ stat.value }}</p>
+              <p class="font-display text-h2 text-accent">
+                <mb-count-up [to]="stat.value" [suffix]="stat.suffix ?? ''" />
+              </p>
               <p class="font-mono text-xs uppercase tracking-wider text-text-secondary mt-2">
                 {{ stat.label }}
               </p>
@@ -46,9 +49,9 @@ import { IntersectDirective } from '@shared/directives/intersect.directive';
 })
 export class AboutSection {
   protected readonly visible = signal(false);
-  protected readonly stats = [
-    { value: '12', label: 'Origins' },
-    { value: '38', label: 'Roasts' },
-    { value: '7', label: 'Years' },
+  protected readonly stats: { value: number; label: string; suffix?: string }[] = [
+    { value: 12, label: 'Origins' },
+    { value: 38, label: 'Roasts' },
+    { value: 7, label: 'Years' },
   ];
 }
