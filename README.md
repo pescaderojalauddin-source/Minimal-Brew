@@ -63,9 +63,12 @@ See [`PROJECT_STRUCTURE.md`](./PROJECT_STRUCTURE.md) for a full file-by-file bre
 ## 🚀 Quick start (local dev)
 
 ### Prerequisites
-- Node **20+** (use `nvm use` — see `.nvmrc`)
-- **pnpm 9+** (`npm install -g pnpm`)
-- **Docker** + Docker Compose
+- Node **22** (use `nvm use` — see `.nvmrc`)
+- **pnpm 9+** (`corepack enable && corepack prepare pnpm@9.15.1 --activate`)
+- **Docker Desktop** + Docker Compose
+- **Git**
+
+> First time setting up a dev machine? See [`LOCAL_SETUP.md`](./LOCAL_SETUP.md) — step-by-step install instructions for Windows, macOS and Linux.
 
 ### 1. Clone and install
 ```bash

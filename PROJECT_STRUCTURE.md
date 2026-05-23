@@ -20,7 +20,8 @@ minimal-brew/
 ├── .gitignore
 ├── README.md                   # обзор проекта, quick start
 ├── PROJECT_STRUCTURE.md        # этот файл
-└── DEPLOYMENT.md               # инструкция по деплою на free tier
+├── DEPLOYMENT.md               # инструкция по деплою на free tier
+└── LOCAL_SETUP.md              # что скачать на ПК для локального запуска
 ```
 
 ### Корневые скрипты (`package.json`)
