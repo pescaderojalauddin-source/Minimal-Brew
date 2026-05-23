@@ -17,13 +17,13 @@ import { ToastService } from '@core/services/toast.service';
       class="reveal mx-auto max-w-container px-6 lg:px-12 py-24 text-center"
     >
       <p class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-4">
-        Newsletter
+Рассылка
       </p>
-      <h2 class="font-display text-h2 leading-tight text-balance max-w-2xl mx-auto">
-        New roasts, brew tips, slow reads.
+<h2 class="font-display text-h2 leading-tight text-balance max-w-2xl mx-auto">
+Новые обжарки, советы по завариванию, долгие чтения.
       </h2>
-      <p class="mt-4 text-text-secondary max-w-md mx-auto">
-        Once a month. No spam, ever. Unsubscribe with one click.
+<p class="mt-4 text-text-secondary max-w-md mx-auto">
+Один раз в месяц. Без спама. Отписка в один клик.
       </p>
 
       <form
@@ -34,11 +34,11 @@ import { ToastService } from '@core/services/toast.service';
           type="email"
           required
           name="email"
-          placeholder="you@example.com"
+placeholder="вы@example.com"
           [(ngModel)]="email"
           class="flex-1 bg-surface border border-border rounded-full px-5 py-3 text-base placeholder:text-text-secondary/60 focus:outline-none focus:border-accent transition-colors"
         />
-        <ui-button type="submit" variant="primary" size="md">Subscribe</ui-button>
+<ui-button type="submit" variant="primary" size="md">Подписаться</ui-button>
       </form>
     </section>
   `,
@@ -50,7 +50,7 @@ export class NewsletterSection {
 
   submit(): void {
     if (!this.email) return;
-    this.toast.success(`Thanks! We'll write to ${this.email} soon.`);
+    this.toast.success(`Спасибо! Скоро напишем вам на ${this.email}.`);
     this.email = '';
   }
 }

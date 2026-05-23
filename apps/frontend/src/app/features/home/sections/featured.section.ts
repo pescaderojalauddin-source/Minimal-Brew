@@ -8,84 +8,84 @@ import { ProductCardComponent } from '@shared/components/product-card/product-ca
 const SAMPLE: Product[] = [
   {
     id: '1',
-    name: 'Yirgacheffe Konga',
+    name: 'Эфиопия «Конга»',
     slug: 'yirgacheffe-konga',
-    description: 'Floral, citrus, honey',
+    description: 'Цветочный, цитрус, мёд',
     longDescription: null,
     type: ProductType.BEANS,
     basePrice: 18,
     images: [
       'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=900&q=80&auto=format&fit=crop',
     ],
-    flavorNotes: ['Floral', 'Citrus', 'Honey'],
-    origin: 'Ethiopia, Yirgacheffe',
-    roastLevel: 'Light',
-    process: 'Washed',
-    altitude: '1900–2200m',
+    flavorNotes: ['Цветочный', 'Цитрус', 'Мёд'],
+    origin: 'Эфиопия, Йиргачеффе',
+    roastLevel: 'Светлая',
+    process: 'Мытая',
+    altitude: '1900–2200 м',
     brewMethods: ['V60', 'Aeropress'],
     nutrition: null,
     ingredients: [],
     isFeatured: true,
     isActive: true,
-    category: { id: 'c1', name: 'Beans', slug: 'beans', parentId: null, image: null },
+    category: { id: 'c1', name: 'Зёрна', slug: 'beans', parentId: null, image: null },
     options: [],
     variants: [],
   },
   {
     id: '2',
-    name: 'Colombia La Esperanza',
+    name: 'Колумбия «Ла Эсперанса»',
     slug: 'colombia-la-esperanza',
-    description: 'Chocolate, caramel, plum',
+    description: 'Шоколад, карамель, слива',
     longDescription: null,
     type: ProductType.BEANS,
     basePrice: 16,
     images: [
       'https://images.unsplash.com/photo-1559525839-d9acfd3fd02f?w=900&q=80&auto=format&fit=crop',
     ],
-    flavorNotes: ['Chocolate', 'Caramel', 'Plum'],
-    origin: 'Colombia, Huila',
-    roastLevel: 'Medium',
-    process: 'Washed',
-    altitude: '1700m',
-    brewMethods: ['Espresso', 'V60'],
+    flavorNotes: ['Шоколад', 'Карамель', 'Слива'],
+    origin: 'Колумбия, Уила',
+    roastLevel: 'Средняя',
+    process: 'Мытая',
+    altitude: '1700 м',
+    brewMethods: ['Эспрессо', 'V60'],
     nutrition: null,
     ingredients: [],
     isFeatured: true,
     isActive: true,
-    category: { id: 'c1', name: 'Beans', slug: 'beans', parentId: null, image: null },
+    category: { id: 'c1', name: 'Зёрна', slug: 'beans', parentId: null, image: null },
     options: [],
     variants: [],
   },
   {
     id: '3',
-    name: 'Kenya Nyeri AA',
+    name: 'Кения Ньери AA',
     slug: 'kenya-nyeri-aa',
-    description: 'Blackcurrant, tomato, brown sugar',
+    description: 'Чёрная смородина, томат, тростниковый сахар',
     longDescription: null,
     type: ProductType.BEANS,
     basePrice: 20,
     images: [
       'https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=900&q=80&auto=format&fit=crop',
     ],
-    flavorNotes: ['Blackcurrant', 'Tomato', 'Brown sugar'],
-    origin: 'Kenya, Nyeri',
-    roastLevel: 'Light',
-    process: 'Washed',
-    altitude: '1800m',
+    flavorNotes: ['Смородина', 'Томат', 'Тростник'],
+    origin: 'Кения, Ньери',
+    roastLevel: 'Светлая',
+    process: 'Мытая',
+    altitude: '1800 м',
     brewMethods: ['V60', 'Chemex'],
     nutrition: null,
     ingredients: [],
     isFeatured: true,
     isActive: true,
-    category: { id: 'c1', name: 'Beans', slug: 'beans', parentId: null, image: null },
+    category: { id: 'c1', name: 'Зёрна', slug: 'beans', parentId: null, image: null },
     options: [],
     variants: [],
   },
   {
     id: '4',
-    name: 'V60 Dripper',
+    name: 'Пуровер V60',
     slug: 'v60-dripper',
-    description: 'Ceramic, slow, beautiful',
+    description: 'Керамика, медленно, красиво',
     longDescription: null,
     type: ProductType.EQUIPMENT,
     basePrice: 28,
@@ -102,7 +102,7 @@ const SAMPLE: Product[] = [
     ingredients: [],
     isFeatured: true,
     isActive: true,
-    category: { id: 'c2', name: 'Equipment', slug: 'equipment', parentId: null, image: null },
+    category: { id: 'c2', name: 'Оборудование', slug: 'equipment', parentId: null, image: null },
     options: [],
     variants: [],
   },
@@ -125,15 +125,15 @@ const SAMPLE: Product[] = [
           <p
             class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-4"
           >
-            Featured
+Избранное
           </p>
-          <h2 class="font-display text-h2">This week we love</h2>
+<h2 class="font-display text-h2">На этой неделе любим</h2>
         </div>
         <a
           routerLink="/menu"
           class="hidden md:inline-block text-sm hover:text-accent transition-colors whitespace-nowrap"
         >
-          See all →
+Смотреть всё →
         </a>
       </div>
 

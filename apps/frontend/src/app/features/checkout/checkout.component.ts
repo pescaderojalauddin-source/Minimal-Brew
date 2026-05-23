@@ -8,11 +8,11 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
-      <h1 class="font-display text-h1 mb-12">Checkout</h1>
+      <h1 class="font-display text-h1 mb-12">Оформление заказа</h1>
       <mb-empty-state
         icon="💳"
-        title="Checkout placeholder"
-        description="Multi-step form (Info → Delivery → Payment) with Stripe will arrive in Sprint 4."
+        title="Чекаут — заглушка"
+        description="Многошаговая форма (Данные → Доставка → Оплата) со Stripe появится в спринте 4."
       />
     </div>
   `,

@@ -8,11 +8,11 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="mx-auto max-w-container px-6 lg:px-12 py-16">
-      <h1 class="font-display text-h1 mb-12">Admin</h1>
+      <h1 class="font-display text-h1 mb-12">Админка</h1>
       <mb-empty-state
         icon="📊"
-        title="Admin panel placeholder"
-        description="Products CRUD, orders management, dashboard with charts — Sprint 7."
+        title="Админ-панель — заглушка"
+        description="CRUD товаров, управление заказами, дашборд с графиками — в спринте 7."
       />
     </div>
   `,

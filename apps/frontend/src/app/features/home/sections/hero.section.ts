@@ -41,30 +41,30 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
         <p
           class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-6 animate-[fade-up_700ms_var(--ease-out-expo)_both]"
         >
-          Specialty Coffee · Est. 2025
+Спешелти-кофе · С 2025
         </p>
 
         <h1
           class="font-display text-display text-balance leading-[1.05] tracking-tight animate-[fade-up_900ms_var(--ease-out-expo)_150ms_both]"
         >
-          Coffee, <em class="not-italic text-accent">brewed</em> slowly.
+Кофе, <em class="not-italic text-accent">заваренный</em> медленно.
         </h1>
 
         <p
           class="mt-8 mx-auto max-w-xl text-body-lg text-text-secondary text-balance animate-[fade-up_900ms_var(--ease-out-expo)_300ms_both]"
         >
-          Single-origin beans, roasted in small batches. A quiet ritual for the people
-          who love the craft.
+Моносортовые зёрна, обжаренные малыми партиями. Тихий ритуал
+          для тех, кто любит ремесло.
         </p>
 
         <div
           class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 animate-[fade-up_900ms_var(--ease-out-expo)_450ms_both]"
         >
           <a routerLink="/menu" mbMagnetic [magneticStrength]="0.4" class="inline-block">
-            <ui-button size="lg" variant="primary">Explore the menu →</ui-button>
+<ui-button size="lg" variant="primary">Смотреть меню →</ui-button>
           </a>
           <a routerLink="/brew-guide" mbMagnetic [magneticStrength]="0.3" class="inline-block">
-            <ui-button size="lg" variant="ghost">Read brew guide</ui-button>
+<ui-button size="lg" variant="ghost">О заваривании</ui-button>
           </a>
         </div>
 
@@ -72,7 +72,7 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
         <div
           class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-text-secondary animate-[fade-in_1000ms_var(--ease-out-expo)_900ms_both]"
         >
-          <span class="font-mono text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+<span class="font-mono text-[10px] uppercase tracking-[0.3em]">Скролл</span>
           <div class="h-12 w-px bg-gradient-to-b from-text-secondary to-transparent"></div>
         </div>
       </div>

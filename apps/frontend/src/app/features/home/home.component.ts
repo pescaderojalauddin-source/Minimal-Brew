@@ -22,14 +22,14 @@ import { MarqueeComponent } from '@shared/ui/marquee/marquee.component';
     <mb-hero />
     <mb-marquee
       [items]="[
-        'Freshly roasted',
-        'Single origin',
-        'Honest pricing',
-        'Brewed slowly',
-        'Small batches',
-        'Hand-picked beans'
+        'Свежая обжарка',
+        'Моносорт',
+        'Честные цены',
+        'Заварено медленно',
+        'Малые партии',
+        'Зёрна вручную'
       ]"
-      ariaLabel="Our promises"
+      ariaLabel="Наши принципы"
     />
     <mb-about-section />
     <mb-featured-section />

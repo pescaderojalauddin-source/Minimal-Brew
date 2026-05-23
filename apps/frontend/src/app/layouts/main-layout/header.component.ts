@@ -34,7 +34,7 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
         <a
           routerLink="/"
           class="font-display text-xl tracking-tight font-semibold"
-          aria-label="Minimal Brew home"
+          aria-label="На главную Minimal Brew"
         >
           Minimal&nbsp;Brew
         </a>
@@ -57,7 +57,7 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
             type="button"
             (click)="onThemeToggle($event)"
             class="rounded-full p-2 hover:bg-bg-secondary transition-colors"
-            [attr.aria-label]="theme.theme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+            [attr.aria-label]="theme.theme() === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему'"
           >
             @if (theme.theme() === 'dark') {
               <svg
@@ -94,7 +94,7 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
           <a
             routerLink="/auth/login"
             class="hidden sm:inline-block rounded-full p-2 hover:bg-bg-secondary transition-colors"
-            aria-label="Account"
+            aria-label="Аккаунт"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
@@ -108,7 +108,7 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
             [magneticStrength]="0.25"
             routerLink="/cart"
             class="relative rounded-full p-2 hover:bg-bg-secondary transition-colors"
-            aria-label="Cart"
+            aria-label="Корзина"
             data-cart-target
           >
             <svg
@@ -187,10 +187,10 @@ export class HeaderComponent {
   @ViewChild('cartLink', { static: false }) cartLink?: ElementRef<HTMLElement>;
 
   protected readonly navLinks = [
-    { path: '/menu', label: 'Menu' },
-    { path: '/brew-guide', label: 'Brew Guide' },
-    { path: '/origins', label: 'Origins' },
-    { path: '/about', label: 'About' },
+    { path: '/menu', label: 'Меню' },
+    { path: '/brew-guide', label: 'Гид' },
+    { path: '/origins', label: 'Происхождение' },
+    { path: '/about', label: 'О нас' },
   ];
 
   constructor() {
