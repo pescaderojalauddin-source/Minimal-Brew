@@ -2,7 +2,7 @@
   "name": "minimal-brew",
   "version": "0.1.0",
   "private": true,
-  "description": "Minimal Brew — specialty coffee e-commerce. Angular + NestJS monorepo.",
+  "description": "Teplye Lapy: animal shelter portfolio site. Angular + NestJS monorepo.",
   "scripts": {
     "dev:frontend": "pnpm --filter @minimal-brew/frontend dev",
     "dev:backend": "pnpm --filter @minimal-brew/backend start:dev",

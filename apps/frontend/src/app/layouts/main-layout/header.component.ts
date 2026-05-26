@@ -33,10 +33,11 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
       >
         <a
           routerLink="/"
-          class="font-display text-xl tracking-tight font-semibold"
-          aria-label="На главную Minimal Brew"
+          class="font-display text-xl tracking-tight font-semibold flex items-center gap-2"
+          aria-label="На главную: Тёплые лапы"
         >
-          Minimal&nbsp;Brew
+          <span class="text-2xl" aria-hidden="true">🐾</span>
+          Тёплые&nbsp;лапы
         </a>
 
         <nav class="hidden md:flex items-center gap-8 text-sm">
@@ -92,23 +93,12 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
           </button>
 
           <a
-            routerLink="/auth/login"
-            class="hidden sm:inline-block rounded-full p-2 hover:bg-bg-secondary transition-colors"
-            aria-label="Аккаунт"
-          >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-              <circle cx="12" cy="7" r="4"/>
-            </svg>
-          </a>
-
-          <a
             #cartLink
             mbMagnetic
             [magneticStrength]="0.25"
-            routerLink="/cart"
+            routerLink="/favorites"
             class="relative rounded-full p-2 hover:bg-bg-secondary transition-colors"
-            aria-label="Корзина"
+            aria-label="Избранное"
             data-cart-target
           >
             <svg
@@ -117,15 +107,23 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.5"
+              stroke-width="1.6"
               stroke-linecap="round"
               stroke-linejoin="round"
               [class.cart-bump]="bumpedAt() > 0"
             >
-              <circle cx="9" cy="21" r="1"/>
-              <circle cx="20" cy="21" r="1"/>
-              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
             </svg>
+          </a>
+
+          <a
+            mbMagnetic
+            [magneticStrength]="0.3"
+            routerLink="/donate"
+            class="hidden sm:inline-flex items-center gap-2 rounded-full bg-accent text-white px-5 py-2 text-sm font-medium hover:bg-accent-hover transition-colors donate-pulse"
+            aria-label="Сделать пожертвование"
+          >
+            Помочь
           </a>
         </div>
       </div>
@@ -159,6 +157,26 @@ import { MagneticDirective } from '@shared/directives/magnetic.directive';
       :host ::ng-deep .cart-bump {
         animation: cart-bump 600ms cubic-bezier(0.22, 1, 0.36, 1);
       }
+      :host ::ng-deep .donate-pulse {
+        position: relative;
+        box-shadow: 0 0 0 0 rgba(var(--accent), 0.55);
+        animation: donate-pulse 2.4s ease-in-out infinite;
+      }
+      :host ::ng-deep .donate-pulse:hover {
+        animation: none;
+        box-shadow: 0 14px 28px -10px rgba(var(--accent), 0.45);
+      }
+      @keyframes donate-pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(var(--accent), 0.45);
+        }
+        70% {
+          box-shadow: 0 0 0 12px rgba(var(--accent), 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(var(--accent), 0);
+        }
+      }
       @keyframes cart-bump {
         0% {
           transform: scale(1);
@@ -187,10 +205,10 @@ export class HeaderComponent {
   @ViewChild('cartLink', { static: false }) cartLink?: ElementRef<HTMLElement>;
 
   protected readonly navLinks = [
-    { path: '/menu', label: 'Меню' },
-    { path: '/brew-guide', label: 'Гид' },
-    { path: '/origins', label: 'Происхождение' },
-    { path: '/about', label: 'О нас' },
+    { path: '/animals', label: 'Подопечные' },
+    { path: '/help', label: 'Как помочь' },
+    { path: '/stories', label: 'Истории' },
+    { path: '/about', label: 'О приюте' },
   ];
 
   constructor() {

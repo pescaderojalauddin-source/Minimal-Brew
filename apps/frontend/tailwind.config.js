@@ -44,6 +44,7 @@ module.exports = {
       boxShadow: {
         soft: '0 4px 24px rgba(26, 20, 16, 0.06)',
         'soft-lg': '0 12px 40px rgba(26, 20, 16, 0.08)',
+        lift: '0 24px 40px -16px rgba(26, 20, 16, 0.18), 0 8px 16px -8px rgba(26, 20, 16, 0.08)',
       },
       transitionTimingFunction: {
         'out-expo': 'cubic-bezier(0.22, 1, 0.36, 1)',

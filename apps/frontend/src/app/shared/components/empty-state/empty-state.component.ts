@@ -14,7 +14,7 @@ import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
   `,
 })
 export class EmptyStateComponent {
-  @Input() icon = '☕';
+  @Input() icon = '🐾';
   @Input() title = 'Nothing here yet';
   @Input() description = '';
 }

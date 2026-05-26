@@ -1,6 +1,8 @@
 import { Routes } from '@angular/router';
 import { MainLayoutComponent } from '@layouts/main-layout/main-layout.component';
 
+const SITE = 'Тёплые лапы';
+
 export const routes: Routes = [
   {
     path: '',
@@ -10,29 +12,53 @@ export const routes: Routes = [
         path: '',
         loadComponent: () =>
           import('@features/home/home.component').then((m) => m.HomeComponent),
-        title: 'Minimal Brew — Кофе, заваренный медленно',
+        title: `${SITE}: приют для домашних животных`,
       },
       {
-        path: 'menu',
+        path: 'animals',
         loadChildren: () =>
           import('@features/catalog/catalog.routes').then((m) => m.CATALOG_ROUTES),
       },
       {
-        path: 'product/:slug',
+        path: 'animals/:slug',
         loadComponent: () =>
           import('@features/product/product.component').then((m) => m.ProductComponent),
       },
       {
-        path: 'cart',
+        path: 'help',
         loadComponent: () =>
-          import('@features/cart/cart-page.component').then((m) => m.CartPageComponent),
-        title: 'Корзина — Minimal Brew',
+          import('@features/brew-guide/brew-guide.component').then((m) => m.BrewGuideComponent),
+        title: `Как помочь: ${SITE}`,
       },
       {
-        path: 'checkout',
+        path: 'stories',
+        loadComponent: () =>
+          import('@features/origins/origins.component').then((m) => m.OriginsComponent),
+        title: `Счастливые истории: ${SITE}`,
+      },
+      {
+        path: 'about',
+        loadComponent: () =>
+          import('@features/about/about.component').then((m) => m.AboutComponent),
+        title: `О приюте: ${SITE}`,
+      },
+      {
+        path: 'author',
+        loadComponent: () =>
+          import('@features/author/author.component').then((m) => m.AuthorComponent),
+        title: `Об авторе: ${SITE}`,
+      },
+      {
+        path: 'donate',
         loadComponent: () =>
           import('@features/checkout/checkout.component').then((m) => m.CheckoutComponent),
-        title: 'Оформление заказа — Minimal Brew',
+        title: `Сделать пожертвование: ${SITE}`,
+      },
+      {
+        path: 'favorites',
+        loadComponent: () =>
+          import('@features/cart/cart-page.component').then((m) => m.CartPageComponent),
+        title: `Избранное: ${SITE}`,
       },
       {
         path: 'account',
@@ -42,30 +68,6 @@ export const routes: Routes = [
       {
         path: 'auth',
         loadChildren: () => import('@features/auth/auth.routes').then((m) => m.AUTH_ROUTES),
-      },
-      {
-        path: 'brew-guide',
-        loadComponent: () =>
-          import('@features/brew-guide/brew-guide.component').then((m) => m.BrewGuideComponent),
-        title: 'Гид по завариванию — Minimal Brew',
-      },
-      {
-        path: 'origins',
-        loadComponent: () =>
-          import('@features/origins/origins.component').then((m) => m.OriginsComponent),
-        title: 'Происхождение — Minimal Brew',
-      },
-      {
-        path: 'about',
-        loadComponent: () =>
-          import('@features/about/about.component').then((m) => m.AboutComponent),
-        title: 'О нас — Minimal Brew',
-      },
-      {
-        path: 'author',
-        loadComponent: () =>
-          import('@features/author/author.component').then((m) => m.AuthorComponent),
-        title: 'Об авторе — Minimal Brew',
       },
     ],
   },

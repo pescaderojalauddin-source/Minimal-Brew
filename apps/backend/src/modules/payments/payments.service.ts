@@ -24,7 +24,7 @@ export class PaymentsService {
 
     const secret = this.config.get<string>('STRIPE_SECRET_KEY');
     if (!secret) {
-      this.logger.warn('STRIPE_SECRET_KEY not configured — returning stub clientSecret');
+      this.logger.warn('STRIPE_SECRET_KEY not configured, returning stub clientSecret');
       return {
         clientSecret: `stub_pi_${order.id}_secret_xxx`,
         paymentIntentId: `stub_pi_${order.id}`,

@@ -18,10 +18,10 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
         </h1>
       </header>
 
-      <div class="relative mx-auto mb-16 aspect-[4/3] max-w-2xl overflow-hidden rounded-lg bg-surface">
+      <div class="relative mx-auto mb-16 aspect-[4/3] max-w-2xl overflow-hidden rounded-2xl bg-surface">
         <img
-          src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?w=1400&q=80&auto=format&fit=crop"
-          alt="Тёплая чашка кофе на столе"
+          src="https://images.unsplash.com/photo-1517960413843-0aee8e2b3285?w=1400&q=80&auto=format&fit=crop"
+          alt="Рабочее место автора"
           loading="lazy"
           class="absolute inset-0 h-full w-full object-cover"
         />
@@ -29,34 +29,32 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
 
       <div class="space-y-7 text-body-lg leading-relaxed text-text-primary">
         <p class="text-balance">
-          Привет. Меня зовут <strong class="font-medium">Андрей Муратов</strong> —
-          и этот сайт мой пет-проект. Маленькая виртуальная кофейня,
-          куда хочется заходить просто чтобы посмотреть, как разворачиваются
-          секции, как карточка плавно «улетает» в корзину, как переключается
-          тема — мягким кругом из точки клика.
+          Привет. Меня зовут <strong class="font-medium">Андрей Муратов</strong>,
+          и этот сайт мой пет-проект для портфолио. Макет сайта приюта
+          домашних животных, куда хочется заходить, чтобы посмотреть на тёплые лица
+          и почитать их истории.
         </p>
 
         <p class="text-balance">
           Я собрал его, чтобы попрактиковаться в
           <span class="font-mono text-base">Angular 17</span> с сигналами и
           standalone-компонентами,
-          <span class="font-mono text-base">NestJS</span> с Prisma и Stripe,
-          и в том, как делать интерфейсы спокойно и тепло: тёплая палитра,
+          <span class="font-mono text-base">NestJS</span> с Prisma,
+          и в том, как делать эмоциональные интерфейсы: тёплая палитра,
           много воздуха, GSAP-микроанимации и внимание к мелочам.
         </p>
 
         <p class="text-balance">
-          Каждая деталь здесь — от тёплых бежевых оттенков и шрифтов
-          Fraunces / Inter до «полёта» товара в корзину и магнитных кнопок —
-          продумана и собрана вручную. Это не финал, это начало:
-          впереди реальный каталог, чекаут со Stripe, программа лояльности
-          и подписка на кофе.
+          Каждая деталь здесь (от тёплых бежевых оттенков и шрифтов
+          Fraunces / Inter до пульсирующей кнопки помощи и магнитных
+          кнопок) продумана и собрана вручную. Настоящего приюта с таким названием
+          нет: все фото и тексты это оформление макета.
         </p>
 
         <p class="text-balance">
           Если хочется обсудить проект, дать обратную связь, предложить
-          сотрудничество или просто поздороваться — буду искренне рад
-          любому сообщению.
+          сотрудничество или просто поздороваться, буду искренне рад любому
+          сообщению.
         </p>
       </div>
 
@@ -98,7 +96,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
         </div>
         <div>
           <p class="font-mono text-xs uppercase tracking-wider mb-2">Год</p>
-          <p>2025 — настоящее</p>
+          <p>2025, настоящее</p>
         </div>
       </div>
     </article>

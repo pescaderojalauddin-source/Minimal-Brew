@@ -12,7 +12,7 @@ export const errorInterceptor: HttpInterceptorFn = (req, next) => {
       } else if (err.status >= 500) {
         toast.error('Something went wrong on our end. Please try again.');
       } else if (err.status === 401) {
-        // silent — handled by auth flow / guards
+        // silent: handled by auth flow / guards
       } else if (err.error?.message && err.status !== 422) {
         const msg = Array.isArray(err.error.message) ? err.error.message[0] : err.error.message;
         toast.error(String(msg));

@@ -1,5 +1,5 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://api.minimal-brew.example.com',
+  apiUrl: 'https://api.teplye-lapy.example.com',
   stripePublishableKey: '',
 };

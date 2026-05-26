@@ -34,7 +34,7 @@ import { FlyToCartService } from '@core/cart/fly-to-cart.service';
               class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
           } @else {
-            <div class="flex h-full items-center justify-center text-4xl opacity-30">☕</div>
+            <div class="flex h-full items-center justify-center text-4xl opacity-30">🐾</div>
           }
         </div>
 
