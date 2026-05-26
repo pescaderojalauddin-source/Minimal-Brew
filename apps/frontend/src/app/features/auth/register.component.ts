@@ -12,7 +12,7 @@ import { ButtonComponent } from '@shared/ui/button/button.component';
     <div class="mx-auto max-w-md px-6 py-20">
 <h1 class="font-display text-h2 mb-2 text-center">Создать аккаунт</h1>
       <p class="text-text-secondary text-center mb-12">
-Присоединяйтесь к Minimal Brew. Конечно же, бесплатно.
+Присоединяйтесь к сообществу Тёплых лап. Бесплатно.
       </p>
 
       <form class="space-y-5">

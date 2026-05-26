@@ -2,7 +2,7 @@ import { Directive, ElementRef, HostListener, Input, inject } from '@angular/cor
 
 /**
  * Subtle parallax effect tied to scroll position.
- * `speed` is a multiplier — 0.2 = element moves 20% of scroll distance.
+ * `speed` is a multiplier, 0.2 means the element moves 20% of scroll distance.
  */
 @Directive({
   selector: '[appParallax]',

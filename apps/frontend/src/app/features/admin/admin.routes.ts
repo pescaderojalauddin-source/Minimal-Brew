@@ -6,6 +6,6 @@ export const ADMIN_ROUTES: Routes = [
     path: '',
     canActivate: [adminGuard],
     loadComponent: () => import('./admin.component').then((m) => m.AdminComponent),
-    title: 'Admin — Minimal Brew',
+    title: 'Админка: Тёплые лапы',
   },
 ];

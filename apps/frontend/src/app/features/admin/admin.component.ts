@@ -11,8 +11,8 @@ import { EmptyStateComponent } from '@shared/components/empty-state/empty-state.
       <h1 class="font-display text-h1 mb-12">Админка</h1>
       <mb-empty-state
         icon="📊"
-        title="Админ-панель — заглушка"
-        description="CRUD товаров, управление заказами, дашборд с графиками — в спринте 7."
+        title="Админ-панель: заглушка"
+        description="CRUD подопечных, отчёты по донатам, волонтёрами и историями: в следующих спринтах."
       />
     </div>
   `,

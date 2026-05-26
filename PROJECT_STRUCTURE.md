@@ -25,16 +25,16 @@ minimal-brew/
 ```
 
 ### Корневые скрипты (`package.json`)
-- `pnpm dev:frontend` — запускает Angular dev server (`localhost:4200`)
-- `pnpm dev:backend` — запускает NestJS в watch-режиме (`localhost:3000`)
-- `pnpm build` — собирает все приложения
-- `pnpm db:up` / `pnpm db:down` — поднимает / опускает Postgres + Redis в Docker
-- `pnpm db:migrate` — применяет миграции Prisma
-- `pnpm db:seed` — засевает БД тестовыми товарами
+- `pnpm dev:frontend` - запускает Angular dev server (`localhost:4200`)
+- `pnpm dev:backend` - запускает NestJS в watch-режиме (`localhost:3000`)
+- `pnpm build` - собирает все приложения
+- `pnpm db:up` / `pnpm db:down` - поднимает / опускает Postgres + Redis в Docker
+- `pnpm db:migrate` - применяет миграции Prisma
+- `pnpm db:seed` - засевает БД тестовыми товарами
 
 ---
 
-## `packages/shared` — общие типы
+## `packages/shared` - общие типы
 
 ```
 packages/shared/
@@ -55,7 +55,7 @@ packages/shared/
 
 ---
 
-## `apps/frontend` — Angular SPA
+## `apps/frontend` - Angular SPA
 
 ```
 apps/frontend/
@@ -86,7 +86,7 @@ apps/frontend/
 └── tsconfig.app.json
 ```
 
-### `src/app/core/` — синглтон-сервисы и инфраструктура
+### `src/app/core/` - синглтон-сервисы и инфраструктура
 Всё, что **существует в одном экземпляре** на всё приложение.
 
 ```
@@ -113,7 +113,7 @@ core/
     └── error.interceptor.ts    # глобальная обработка ошибок → toast
 ```
 
-### `src/app/shared/` — переиспользуемое
+### `src/app/shared/` - переиспользуемое
 Компоненты, директивы и пайпы, которые используются в нескольких фичах.
 
 ```
@@ -129,7 +129,7 @@ shared/
 │   ├── toast/                  # отображение тостов из ToastService
 │   ├── badge/
 │   ├── tag/
-│   └── icon/                   # <ui-icon name="cart"> — SVG-спрайт
+│   └── icon/                   # <ui-icon name="cart"> - SVG-спрайт
 ├── components/                 # композитные блоки
 │   ├── product-card/           # карточка товара в каталоге
 │   ├── price/                  # форматирование цены
@@ -151,7 +151,7 @@ shared/
     └── route.animation.ts
 ```
 
-### `src/app/layouts/` — обёртки страниц
+### `src/app/layouts/` - обёртки страниц
 Содержат хедер/футер/сайдбар, в которых рендерится контент через `<router-outlet>`.
 
 ```
@@ -167,8 +167,8 @@ layouts/
     └── admin-sidebar.component.ts
 ```
 
-### `src/app/features/` — фичи (страницы)
-Каждая фича — изолированный модуль с собственным роутингом, компонентами, сервисами и store.
+### `src/app/features/` - фичи (страницы)
+Каждая фича - изолированный модуль с собственным роутингом, компонентами, сервисами и store.
 
 ```
 features/
@@ -254,7 +254,7 @@ features/
 
 ---
 
-## `apps/backend` — NestJS API
+## `apps/backend` - NestJS API
 
 ```
 apps/backend/
@@ -278,14 +278,14 @@ apps/backend/
 └── tsconfig.build.json
 ```
 
-### `src/common/` — инфраструктура
+### `src/common/` - инфраструктура
 Всё, что используется во многих модулях.
 
 ```
 common/
 ├── decorators/
-│   ├── current-user.decorator.ts   # @CurrentUser() — достаёт user из request
-│   ├── public.decorator.ts         # @Public() — отмечает endpoint как открытый
+│   ├── current-user.decorator.ts   # @CurrentUser() - достаёт user из request
+│   ├── public.decorator.ts         # @Public() - отмечает endpoint как открытый
 │   └── roles.decorator.ts          # @Roles('ADMIN')
 ├── guards/
 │   ├── jwt-auth.guard.ts           # глобальный: пропускает только с валидным JWT
@@ -299,7 +299,7 @@ common/
     └── parse-cuid.pipe.ts          # валидирует CUID в URL
 ```
 
-### `src/modules/` — бизнес-модули
+### `src/modules/` - бизнес-модули
 Каждый модуль = controller + service + DTO. Изолирован, имеет одну ответственность.
 
 ```
@@ -371,22 +371,22 @@ modules/
     └── templates/                  # HTML-шаблоны писем
 ```
 
-### `prisma/schema.prisma` — модель БД
+### `prisma/schema.prisma` - модель БД
 Содержит все таблицы:
 
-- **User** — пользователь, роль (USER/ADMIN), points, loyaltyTier
-- **RefreshToken** — токены для refresh flow
-- **Address** — адреса доставки пользователя
-- **Category** — категории с вложенностью
-- **Product** — товар (напиток / зерно / оборудование), origin, flavorNotes
-- **ProductOption** — опции (размер, помол)
-- **ProductVariant** — конкретный SKU с ценой и остатком
-- **Cart** + **CartItem** — корзина (если хранится на бэке)
-- **Order** + **OrderItem** — заказы
-- **Promo** — промокоды
-- **Favorite** — избранное
-- **Review** — отзывы (рейтинг + текст)
-- **Subscription** — подписка на регулярную доставку кофе
+- **User** - пользователь, роль (USER/ADMIN), points, loyaltyTier
+- **RefreshToken** - токены для refresh flow
+- **Address** - адреса доставки пользователя
+- **Category** - категории с вложенностью
+- **Product** - товар (напиток / зерно / оборудование), origin, flavorNotes
+- **ProductOption** - опции (размер, помол)
+- **ProductVariant** - конкретный SKU с ценой и остатком
+- **Cart** + **CartItem** - корзина (если хранится на бэке)
+- **Order** + **OrderItem** - заказы
+- **Promo** - промокоды
+- **Favorite** - избранное
+- **Review** - отзывы (рейтинг + текст)
+- **Subscription** - подписка на регулярную доставку кофе
 
 ---
 
@@ -432,7 +432,7 @@ ToastService.success("Added to cart")
 | Добавить новое API-поле | (1) Prisma schema → migrate, (2) DTO в `apps/backend/src/modules/.../dto/`, (3) тип в `packages/shared/`, (4) использовать на фронте |
 | Поменять текст хедера / футера | `apps/frontend/src/app/layouts/main-layout/` |
 | Изменить анимацию появления секций | `apps/frontend/src/app/shared/directives/intersect.directive.ts` + CSS в секции |
-| Добавить новый JWT-protected endpoint | Создай метод в controller, по умолчанию защищён глобальным `JwtAuthGuard`. Для публичного — добавь `@Public()` |
+| Добавить новый JWT-protected endpoint | Создай метод в controller, по умолчанию защищён глобальным `JwtAuthGuard`. Для публичного - добавь `@Public()` |
 | Засеять новые товары | `apps/backend/prisma/seed.ts` → `pnpm db:seed` |
 | Запустить только бэк / только фронт | `pnpm dev:backend` / `pnpm dev:frontend` |
 | Открыть Prisma Studio (UI для БД) | `pnpm db:studio` |

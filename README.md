@@ -1,6 +1,6 @@
-# Minimal Brew ☕
+# Тёплые лапы 🐾
 
-> A minimalist specialty coffee e-commerce. Built as a full-stack pet project with **Angular** + **NestJS**.
+> Эмоциональный сайт-приют для брошенных собак и кошек. Пет-проект для портфолио на **Angular 17** + **NestJS**.
 
 ![status](https://img.shields.io/badge/status-WIP-orange)
 ![angular](https://img.shields.io/badge/Angular-17-DD0031)
@@ -8,153 +8,144 @@
 ![prisma](https://img.shields.io/badge/Prisma-5-2D3748)
 ![tailwind](https://img.shields.io/badge/Tailwind-3-38B2AC)
 
----
+> Изначально проект собирался как кофейня (бренд `Minimal Brew`). Сейчас он
+> отрефакторен в сайт приюта `Тёплые лапы`. Внутренние идентификаторы
+> (`apps/frontend`, `@minimal-brew/*`, миграции) сохранены, чтобы коммит-история
+> и зависимости работали без боли.
 
-## ✨ What it is
+## Что это
 
-Minimal Brew is a learning project that demonstrates a complete full-stack e-commerce flow:
+Учебный фронтенд-проект с акцентом на UI/UX, анимации и чистый код:
 
-- **Beautiful, minimalist UI** with smooth animations (parallax, scroll-triggered, FLIP, view transitions)
-- **Specialty coffee theme** — beans with origins/flavor notes, brew guides, subscriptions
-- **Full e-commerce flow** — catalog → product → cart → multi-step checkout → Stripe payment → order tracking
-- **Auth with JWT + refresh tokens** stored in `httpOnly` cookies
-- **Admin panel** for managing products and orders
-- **Dark / light theme** with view-transition animation
-- **Free-tier friendly deploy** — Vercel + Railway + Neon + Upstash + Cloudinary + Resend
+- Полноэкранный hero с параллаксом и стэггер-анимацией.
+- Карточки животных с hover-lift, плавным появлением и live-фильтром по виду.
+- Анимированные счётчики `1250+ / 980+ / 45` (count-up в момент появления).
+- Раздел `Как помочь`: волонтёрство, опека, пожертвование, корм, репост.
+- Реалистичная страница доната с пресетами сумм и подпиской.
+- Магнитные кнопки, marquee-лента, fly-to-target анимация, View Transitions
+  для смены темы, анимированный underline в навигации.
+- Тёмная и светлая темы, переключаются мягким кругом из точки клика.
+- Никаких длинных тире в текстах: только двоеточия, короткие дефисы и запятые.
 
-## 🧱 Tech stack
+## Стек
 
 ### Frontend (`apps/frontend`)
-- **Angular 17+** — standalone components, signals
-- **Tailwind CSS** — utility-first styling
-- **GSAP** — advanced animations (FLIP, scroll-trigger)
-- **Lottie** (`ngx-lottie`) — animated illustrations
-- **Angular CDK** — drawer, overlay, drag&drop
+- Angular 17 (standalone, signals, View Transitions)
+- Tailwind CSS + кастомные RGB-токены (`apps/frontend/src/styles/tokens.css`)
+- GSAP (магнитные кнопки, fly-to-target FLIP-анимация)
+- Анимационные директивы: `appIntersect`, `appParallax`, `appMagnetic`
 
 ### Backend (`apps/backend`)
-- **NestJS 10** — modular, DI-driven backend
-- **Prisma 5** — type-safe ORM
-- **PostgreSQL 16** — primary database
-- **Redis** — cache + BullMQ queues
-- **Passport + JWT** — authentication
-- **Stripe** — payments (test mode)
-- **Resend** — transactional email
-- **Swagger** — auto-generated API docs at `/api/docs`
+- NestJS 10, Prisma 5, PostgreSQL 16, Redis 7
+- JWT-аутентификация (access + refresh в httpOnly-cookies)
+- Swagger на `/api/docs`
 
 ### Shared (`packages/shared`)
-- TypeScript types and enums shared between frontend and backend
+- Типы TypeScript, общие для фронта и бэка.
 
-## 📁 Repository layout
+## Структура
 
 ```
 minimal-brew/
 ├── apps/
-│   ├── frontend/              # Angular SPA
+│   ├── frontend/              # Angular SPA (Тёплые лапы)
 │   └── backend/               # NestJS API
 ├── packages/
-│   └── shared/                # Shared TS types
-├── docker-compose.yml         # Postgres + Redis (local dev)
+│   └── shared/                # Общие типы
+├── docker-compose.yml         # Postgres + Redis (локальная разработка)
 ├── pnpm-workspace.yaml
 └── package.json
 ```
 
-See [`PROJECT_STRUCTURE.md`](./PROJECT_STRUCTURE.md) for a full file-by-file breakdown of what each directory and file is responsible for.
+Подробно по файлам: [`PROJECT_STRUCTURE.md`](./PROJECT_STRUCTURE.md).
 
-## 🚀 Quick start (local dev)
+## Локальный запуск
 
-### Prerequisites
-- Node **22** (use `nvm use` — see `.nvmrc`)
+### Что должно стоять
+- Node **22** (`nvm use`, см. `.nvmrc`)
 - **pnpm 9+** (`corepack enable && corepack prepare pnpm@9.15.1 --activate`)
 - **Docker Desktop** + Docker Compose
 - **Git**
 
-> First time setting up a dev machine? See [`LOCAL_SETUP.md`](./LOCAL_SETUP.md) — step-by-step install instructions for Windows, macOS and Linux.
+Подробная инструкция для Windows / macOS / Linux: [`LOCAL_SETUP.md`](./LOCAL_SETUP.md).
 
-### 1. Clone and install
+### 1. Клонировать и установить
 ```bash
-git clone https://github.com/<your-user>/minimal-brew.git
-cd minimal-brew
+git clone https://github.com/pescaderojalauddin-source/Minimal-Brew.git teplye-lapy
+cd teplye-lapy
 pnpm install
 ```
 
-### 2. Set up env vars
+### 2. Переменные окружения
 ```bash
 cp .env.example .env
-# edit .env if you want — defaults work for local dev
 ```
 
-### 3. Start Postgres + Redis
+### 3. Поднять Postgres и Redis
 ```bash
 pnpm db:up
 ```
 
-### 4. Run migrations and seed sample products
+### 4. Миграции и сидер
 ```bash
 pnpm db:migrate
 pnpm db:seed
 ```
 
-### 5. Run apps (in two terminals)
+### 5. Запуск (в двух терминалах)
 ```bash
-# terminal 1 — backend at http://localhost:3000
+# терминал 1: бэкенд на http://localhost:3000
 pnpm dev:backend
 
-# terminal 2 — frontend at http://localhost:4200
+# терминал 2: фронтенд на http://localhost:4200
 pnpm dev:frontend
 ```
 
-Open [http://localhost:4200](http://localhost:4200).
+Открыть [http://localhost:4200](http://localhost:4200).
+API-документация: [http://localhost:3000/api/docs](http://localhost:3000/api/docs).
 
-API docs (Swagger) — [http://localhost:3000/api/docs](http://localhost:3000/api/docs).
+## Дизайн-система
 
-## 🎨 Design system
+- **Палитра:** тёплый бежево-кремовый фон, мягкий оранжевый акцент `#C8794A`.
+- **Шрифты:** `Fraunces` (заголовки), `Inter` (текст), `JetBrains Mono` (цифры).
+- **Шкала отступов:** 4-8-12-16-24-32-48-64-96-128.
+- **Радиусы:** 4 / 8 / 16 / 24 / 9999.
+- **Тема:** светлая по умолчанию, тёмная переключается через View Transitions.
 
-- **Colors:** warm beige / coffee / cream palette + single `#C8794A` accent. Full token set in `apps/frontend/src/styles/tokens.css`.
-- **Type:** `Fraunces` (headings) + `Inter` (body) + `JetBrains Mono` (numbers).
-- **Spacing scale:** 4-8-12-16-24-32-48-64-96-128.
-- **Radius:** 4 / 8 / 16 / 9999.
-- **Theme:** dark / light, toggled with View Transitions API.
+## Что внутри (анимации)
 
-## ✨ Animation techniques
+- Scroll-fade-up для секций через `appIntersect` и Angular Animations.
+- Параллакс hero (`appParallax`).
+- Magnetic-кнопки (GSAP).
+- Marquee-лента в hero.
+- Count-up счётчики в секции `О приюте`.
+- View Transitions при переключении темы и навигации.
+- Stagger-появление карточек в каталоге.
+- Pulsing-эффект на кнопке `Помочь` и hover-fill.
 
-- **Scroll-triggered fade-up** for sections (Intersection Observer + Angular Animations)
-- **Parallax** on hero (`appParallax` directive + scroll listener)
-- **FLIP "fly-to-cart"** for "Add to cart" (GSAP `Flip` plugin)
-- **View transitions** for theme switch and route transitions
-- **Stagger animations** for catalog cards
-- **Skeleton loaders** instead of spinners
-- **Lottie** on success / empty states
+## Маршруты
 
-## 🗺️ Roadmap
-
-See [`minimal-brew-plan.md`](./minimal-brew-plan.md) (or the original plan) for the full sprint roadmap.
-
-Current status: **Sprint 0–1 in progress** (monorepo scaffolding + design system + home page).
-
-- [x] Sprint 0 — Monorepo, Docker, Prisma, Tailwind, tokens
-- [x] Sprint 1 — Home page, hero, header, footer, dark theme
-- [ ] Sprint 2 — Catalog + product page
-- [ ] Sprint 3 — Auth + cart
-- [ ] Sprint 4 — Checkout + Stripe
-- [ ] Sprint 5 — Account
-- [ ] Sprint 6 — Brew Guide, Origins map, Quiz
-- [ ] Sprint 7 — Admin panel
-- [ ] Sprint 8 — Polish + deploy
-
-## 🚢 Deploy
-
-See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for step-by-step deployment to free-tier services:
-
-| Service | Platform |
+| Путь | Что внутри |
 |---|---|
-| Frontend (Angular) | **Vercel** |
-| Backend (NestJS) | **Railway** |
-| PostgreSQL | **Neon** |
-| Redis | **Upstash** |
-| Images | **Cloudinary** |
-| Email | **Resend** |
-| Payments | **Stripe** (test mode) |
+| `/` | Главная: hero, marquee, о приюте, наши подопечные, как помочь, новостная подписка |
+| `/animals` | Каталог подопечных с фильтром по виду |
+| `/animals/:slug` | Карточка хвостика с историей |
+| `/help` | Пять способов помочь: волонтёрство, опека, пожертвование, корм, репост |
+| `/stories` | Счастливые истории найденных домов |
+| `/donate` | Форма пожертвования с пресетами сумм и подпиской |
+| `/about` | О приюте |
+| `/author` | Об авторе сайта |
+| `/favorites` | Избранные хвостики (заглушка) |
+| `/auth/login`, `/auth/register` | Авторизация (заглушка) |
+| `/account` | Личный кабинет (заглушка) |
+| `/admin` | Админ-панель (заглушка) |
 
-## 📜 License
+## Деплой
 
-MIT — feel free to use this as a learning reference for your own portfolio project.
+См. [`DEPLOYMENT.md`](./DEPLOYMENT.md): пошаговый деплой на бесплатные тарифы
+(Vercel + Railway + Neon + Upstash + Cloudinary + Resend).
+
+## Автор
+
+Андрей Муратов · Краснодар · 2025.
+Telegram [@m203ac](https://t.me/m203ac) · `andrey@dev-coder.ru`.

@@ -1,4 +1,4 @@
-// Minimal Brew — Prisma schema
+// Minimal Brew: Prisma schema
 
 generator client {
   provider = "prisma-client-js"

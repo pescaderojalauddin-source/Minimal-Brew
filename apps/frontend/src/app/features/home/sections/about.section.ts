@@ -19,16 +19,15 @@ import { CountUpComponent } from '@shared/ui/count-up/count-up.component';
           <p
             class="font-mono text-xs uppercase tracking-[0.3em] text-text-secondary mb-6"
           >
-Наша история
+            О приюте
           </p>
-<h2 class="font-display text-h1 leading-tight text-balance">
-Мы одержимы <em class="not-italic text-accent">мелочами</em>,
-чтобы вы просто наслаждались чашкой.
+          <h2 class="font-display text-h1 leading-tight text-balance">
+            Мы не просто <em class="not-italic text-accent">приют</em>.
           </h2>
-<p class="mt-8 text-body-lg text-text-secondary max-w-xl leading-relaxed">
-У каждого зерна есть имя: ферма, высота, процесс обработки.
-Мы дегустируем, обжариваем и делимся тем, что любим.
-Без горечи, без лишнего шума.
+          <p class="mt-8 text-body-lg text-text-secondary max-w-xl leading-relaxed">
+            Мы: временный дом, где лечат раны и возвращают веру в людей.
+            Каждый день мы спасаем, лечим и находим семьи для брошенных
+            животных.
           </p>
         </div>
 
@@ -51,8 +50,8 @@ import { CountUpComponent } from '@shared/ui/count-up/count-up.component';
 export class AboutSection {
   protected readonly visible = signal(false);
   protected readonly stats: { value: number; label: string; suffix?: string }[] = [
-    { value: 12, label: 'Стран' },
-    { value: 38, label: 'Обжарок' },
-    { value: 7, label: 'Лет' },
+    { value: 1250, label: 'Спасённых жизней', suffix: '+' },
+    { value: 980, label: 'Нашли дом', suffix: '+' },
+    { value: 45, label: 'Волонтёров' },
   ];
 }
